@@ -5,6 +5,8 @@ import { events } from "@/lib/events";
 import KpiBar from "@/components/KpiBar";
 import ImageGallery from "@/components/ImageGallery";
 import SubscribeForm from "@/components/SubscribeForm";
+import CopyLinkButton from "@/components/CopyLinkButton";
+import { is } from "zod/locales";
 
 export async function generateStaticParams() {
   return events.map((e) => ({ slug: e.slug }));
@@ -87,6 +89,12 @@ export default async function EventoDetail({
           <SubscribeForm context={ev.title} />
         </section>
         )}
+
+      {isPlanned && (
+        <section className="space-y-3">
+            <CopyLinkButton/>
+        </section>
+      )}
     </div>
   );
 }

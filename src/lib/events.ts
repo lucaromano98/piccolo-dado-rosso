@@ -31,11 +31,18 @@ export const events: EventItem[] = [
     hero: "/images/campo77/hero.jpg",   
     imagePosition: "center 35%",
     stats: { players: 50, sessions: 37, satisfaction: 95 },
+    startDate: "2017",
+    endDate: "2025",
+    locationName: "Il Tabor",
+    locationAddressLocality: "Isernia",
+    locationAddressRegion: "Campania",
+    locationAddressCountry: "Italia",
     gallery: [
       { src: "/images/campo77/gallery1.jpg", alt: "Foto di scena 1" },
       { src: "/images/campo77/gallery2.jpg", alt: "Foto di scena 2" },
       { src: "/images/campo77/gallery3.jpg", alt: "Foto di scena 3" },
     ],
+
   },
   {
     slug: "greever",

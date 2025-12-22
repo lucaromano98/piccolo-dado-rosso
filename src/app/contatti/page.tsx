@@ -20,7 +20,7 @@ export default function ContattiPage() {
           <div className="rounded-xl border border-neutral-800 p-4 bg-neutral-900/50">
             <div className="text-sm text-neutral-300">Email</div>
             <Link href="mailto:info@pdr.it" className="text-white hover:underline">
-              lucaromano0798@gmail.com
+              info@pdr.it
             </Link>
           </div>
           <div className="rounded-xl border border-neutral-800 p-4 bg-neutral-900/50">
